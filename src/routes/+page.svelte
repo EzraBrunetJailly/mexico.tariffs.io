@@ -1,12 +1,99 @@
 <script>
 	import '../assets/global-styles.css';
 
+	import {base} from '$app/paths';
 	import TitleStandard from '$lib/TitleStandard.svelte';
 	import Logo from '$lib/LogoTop.svelte';
 	import ImageSingle from '$lib/ImageSingle.svelte';
-    import Password from '$lib/Password.svelte';
+    //import Password from '$lib/Password.svelte';
     //import ScrollyImages from "$lib/ScrollyImages.svelte";
 
+    const timelineEvents = [
+        {
+            date: "February 2025",
+            title: "US Announces 25% Tariffs with 30-Day Mexico Delay",
+            description: "The U.S., under the International Emergency Economic Powers Act (IEEPA), announces a blanket 25% tariff on all imported goods not covered by the USMCA due to 'fentanyl' and 'migration'. Mexico secures a temporary 30-day delay to allow room for bilateral negotiations.",
+            url: "https://www.bbc.com/news/articles/c87d5rlee52o"
+        },
+        {
+            date: "March 4, 2025",
+            title: "Mexico Delays Planned Counter-Tariffs",
+            description: "The U.S. 30 day tariff delay ends. Mexico outlines a framework for retaliatory counter-tariffs but halts implementation to continue diplomatic talks with Washington.",
+            url: "https://www.dlapiper.com/en-ca/insights/publications/2025/03/president-trump-implements-tariffs-on-goods-imported-from-mexico-canada-china"
+        },
+        {
+            date: "March 2025",
+            title: "Sectoral Steel, Aluminium, and Automobile Tariffs",
+            description: "The U.S. introduces 25% sectoral tariffs under section 232 of the Trade Expansion Act of 1962.",
+            url: "https://www.chrobinson.com/en-us/resources/insights-and-advisories/trade-tariff-insights/tariff-timeline/"
+        },
+        {
+            date: "April 3, 2025",
+            title: "US Modifies Car and Baseline Tariffs",
+            description: "The U.S. shifts strategy, implementing a 10% baseline tariff while exempting Mexico from it.",
+            url: "https://edition.cnn.com/2025/04/03/americas/mexico-praises-preferential-us-tariffs-treatment-latam-intl"
+        },
+        {
+            date: "April 9, 2025",
+            title: "White House Denies Tariff Pause and Targets Energy",
+            description: "The White House pauses global tariffs on many countries for a 90-day period, excluding CUSMA (Canada-United States-Mexico Agreement) partners. The U.S. enforces a 25% tariff on non-CUSMA goods alongside a 10% tariff on Mexican energy and potash.",
+            url: "https://www.reuters.com/world/americas/us-tariffs-mexico-canada-unaffected-by-90-day-pause-white-house-official-says-2025-04-09/"
+        },
+        {
+            date: "June 4, 2025",
+            title: "US Doubles Steel and Aluminum Tariffs",
+            description: "The initial 25% tariffs on steel and aluminum are doubled to 50%. Preliminary copper tariffs are introduced into the trade pipeline.",
+            url: "https://www.aljazeera.com/economy/2025/6/4/donald-trumps-50-steel-and-aluminium-tariffs-take-effect"
+        },
+        {
+            date: "July 2025",
+            title: "Tomato Duties Imposed",
+            description: "The U.S. formalizes a 25% 'Fentanyl Tariff' functioning as a blanket non-CUSMA duty on Mexico. On July 14, a targeted 17.09% tariff is placed specifically on Mexican tomato imports.",
+            url: "https://www.cbc.ca/news/world/trump-tariffs-south-korea-1.7598259"
+        },
+        {
+            date: "August 2025",
+            title: "Copper Derivatives and De Minimis Exemptions Restricted",
+            description: "A 50% tariff takes effect on August 1 for semi-finished copper products and derivatives (pipes, wires, components). On August 29, the U.S. suspends duty-free de minimis treatment for low-value import exemptions.",
+            url: "https://www.whitehouse.gov/presidential-actions/2025/07/adjusting-imports-of-copper-into-the-united-states/"
+        },
+        {
+            date: "September 29, 2025",
+            title: "Softwood and Timber Tariffs Set",
+            description: "The White House expands raw material restrictions, issuing a proclamation to adjust and penalize imports of timber, lumber, and their derivatives.",
+            url: "https://www.whitehouse.gov/presidential-actions/2025/09/adjusting-imports-of-timber-lumber-and-their-derivative-products-into-the-united-states/"
+        },
+        {
+            date: "October 14, 2025",
+            title: "Furniture and Cabinet Tariffs Activated",
+            description: "A 10% baseline tariff is applied to softwood timber and kitchen cabinets, while duties on upholstered furniture scale up sharply to between 30% and 50%.",
+            url: "https://www.blakes.com/insights/us-canada-tariffs-timeline-of-key-dates-and-documents/"
+        },
+        {
+            date: "February 12, 2026",
+            title: "Mexico Imposes Tariffs on Non-Trade-Deal Nations",
+            description: "Mexico imposes tariffs of up to 50% on countries with which it does not hold a free trade agreement.",
+            url: "https://forbes.com.mx/china-y-mexico-mantienen-consultas-comerciales-en-pekin-tras-la-subida-de-aranceles/"
+        },
+        {
+            date: "February 20, 2026",
+            title: "Supreme Court Strikes Down Tariffs; Surcharge Replaces Them",
+            description: "The U.S. Supreme Court rules that the IEEPA-backed general tariffs are unconstitutional. The White House immediately pivots, substituting a 10% temporary import surcharge for 150 days under the Trade Act of 1974.",
+            url: "https://www.whitehouse.gov/presidential-actions/2026/02/ending-certain-tariff-actions/"
+        },
+        {
+            date: "April 6, 2026",
+            title: "Full-Value Enforcement on Industrial Metals",
+            description: "The U.S. strengthens its metal restrictions, imposing tariffs on the entire value of steel, aluminum, and copper articles, including finished downstream derivatives.",
+            url: "https://www.whitehouse.gov/presidential-actions/2026/04/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states/"
+        },
+        {
+            date: "May 2026",
+            title: "EU and Mexico Finalize Free Trade Agreement",
+            description: "Mexico and the European Union sign an expansive trade pact, eliminating tariffs on 99% of exchanged products.",
+            url: "https://www.dw.com/es/ue-y-m%C3%A9xico-firman-pacto-comercial-que-deja-sin-arancel-a-99-de-productos-intercambiados/a-77258716"
+        }
+    ];
 </script>
 
 
@@ -37,20 +124,19 @@
 
 	<Logo logoType="Blue" backgroundColor="var(--brandWhite)"/>
 
-	<!-- <ImageSingle
-		imageURL="./choro-figure-updated.svg"
+	<ImageSingle
+		imageURL={`${base}/images/cover_image.PNG`}
 		caption=''
-		source=''
-		//maxWidth='680px'
-		link='No'
-	/> -->
+		//source={`${base}/images/choro_figure_updated.png`}
+		maxWidth='680px'
+		link='No'/>
 
 	<TitleStandard
-		title="Tariff Geography of Mexico"
+		title="Tariff Impacts | Mexico"
 		subtitle=""
 	/>
 
-	<Password/>
+	<!--Password/-->
 
 	<div class="text">	
 
@@ -64,7 +150,7 @@
 
 		<ul>
 		<li>
-			<a href="./map">See the interactive mapping tool of potential direct exposure to U.S. tariffs</a> related to specific sectors (e.g. automotive, steel, copper, energy & natural resources) across Canada at the neighbourhood level, measured by 1) businesses and 2) employment (based on place of work).
+			<a href="./map">See the interactive mapping tool of potential direct exposure to U.S. tariffs</a> related to specific sectors (e.g. automotive, steel, copper, energy & natural resources) across Mexico at the neighbourhood level, measured by 1) businesses and 2) employment (based on place of work).
 		</li>
 
 		</ul>
@@ -87,27 +173,37 @@
 		</li>
 		</ul>
 
-		<p>
-			U.S. Tariffs Imposed on Mexico (As of March 2025)
-		</p>
+		<ImageSingle
+		imageURL={`${base}/images/cent_figure_updated.png`}
+		caption=''
+		//source={`${base}/images/choro_figure_updated.png`}
+		maxWidth='680px'
+		link='No'/>
 
-		<ul>
-		<li>
-			Section 232 Aluminum Tariff: A 25% national security tariff on all aluminum imports from Mexico (raised from a previous 10% baseline rate).
-		</li>
-			
-		<li>
-			Mexican Energy Tariff: A 25% tariff applied specifically to Mexican energy exports (classified under the IEEPA order without the carve-outs offered to other nations).
-		</li>
-			
-		<li>
-			Section 232 Steel Tariff: A 25% national security tariff on all steel imports from Mexico, enacted by terminating prior country-specific exemptions.
-		</li>
+		<h2>
+			U.S. Tariffs Imposed on Mexico, a Timeline
+		</h2>
 
-		<li>
-			Universal IEEPA Tariff (Non-USMCA Goods): A 25% tariff applied to all Mexican imports that do not meet United States-Mexico-Canada Agreement (USMCA) rules of origin.
-		</li>
-		</ul>
+<div class="timeline-container">
+    <div class="timeline-line"></div>
+
+    {#each timelineEvents as event}
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            
+            <div class="timeline-content">
+                <span class="event-date">{event.date}</span>
+                <h3 class="event-title">
+                    <a href={event.url} target="_blank" rel="noopener noreferrer">
+                        {event.title}
+                        <span class="link-arrow">→</span>
+                    </a>
+                </h3>
+                <p class="event-description">{event.description}</p>
+            </div>
+        </div>
+    {/each}
+</div>
 
 		<h3>
 			Methodology
@@ -122,7 +218,7 @@
 		</p>
 
 		<p>
-			The Merchandise Trade Balance of Mexico (BCMM) tracks goods moving through national customs offices, utilizing administrative records called pedimentos (customs declarations) processed through the Automated Integrated Customs System (SAAI). It is coordinated between Mexico’s National Institute of Statistics and Geography (INEGI), the Tax Administration Service (SAT ), Ministry of Economy (SE ), and the Bank of Mexico (BANXICO). Commodities are classified under the Law of General Import and Export Tax Tariffs (TIGIE), which aligns with the international World Trade Organization (WTO) Harmonized System (HS). Exports are valued at Free on Board (FOB) prices, while imports use both FOB and Cost, Insurance, and Freight (CIF).
+			The Merchandise Trade Balance of Mexico (BCMM) tracks goods moving through national customs offices, utilizing administrative records called pedimentos (customs declarations) processed through the Automated Integrated Customs System (SAAI). It is coordinated between Mexico’s National Institute of Statistics and Geography (INEGI), the Tax Administration Service (SAT), Ministry of Economy (SE), and the Bank of Mexico (BANXICO). Commodities are classified under the Law of General Import and Export Tax Tariffs (TIGIE), which aligns with the international World Trade Organization (WTO) Harmonized System (HS). Exports are valued at Free on Board (FOB) prices, while imports use both FOB and Cost, Insurance, and Freight (CIF).
 		</p>
 
 		<p>
@@ -134,7 +230,7 @@
 		</p>
 
 		<p>
-			INEGI’s Directorio Estadístico Nacional de Unidades Económicas (DENUE) maintains Mexico’s publicly available comprehensive business directory sourced from the Statistical Business Registry of Mexico (RENEM). The directory currently lists over six million active economic units. 
+			INEGI’s Directorio Estadístico Nacional de Unidades Económicas (DENUE) maintains Mexico’s publicly available comprehensive business directory sourced from the Statistical Business Registry of Mexico (RENEM). The directory currently lists nearly six million active economic units. 
 		</p>
 
 		<h4>
@@ -149,29 +245,126 @@
 			Ezra gratefully recognizes the work of the <a href="https://mappingtariffs.org/">School of Cities, Mapping Tariffs</a> team. Their inspirational work, and open methodology made this project possible.
 		</p>
 
-		<p>
-			<!-- <a href="https://jamaps.github.io/" target="_blank">Jeff Allen, PhD</a> is a Senior Research Associate and the Lead of Data Visualization at the School of Cities at the University of Toronto.  -->
-		</p>
-
-		<p>
-			<!-- <a href="https://mkbs-mkbs2000.github.io/Personal-Portfolio/" target="_blank">Muhammad Khalis Bin Samion</a> completed his honours undergraduate degree at the University of Toronto in human geography and urban studies. He is currently earning a master’s degree in urban spatial science at University College London.  -->
-		</p>
-
-		<p>
-			<!-- <a href="https://www.linkedin.com/in/yihoi-jung-0b95351b5/" target="_blank">Yihoi Jung</a>  is a Data Analyst Research Assistant at the School of Cities and has completed his undergraduate degree at the University of Toronto Scarborough in Statistics and City Studies. -->
-		</p>
-
-		<p>
-			<!-- <a href="https://www.linkedin.com/in/eli-easton-77bb60273/" target="_blank">Eli Easton</a> is a senior undergraduate student at the University of Toronto where he is studying economics and public policy. -->
-		</p>
-
-		<p>
-			<!-- <a href="https://www.geography.utoronto.ca/people/directories/all-faculty/richard-difrancesco" target="_blank">Richard DiFrancesco, PhD</a> is Associate Professor in the Department of Geography and Planning at the University of Toronto and has expertise in input-output data and models. -->
-		</p>
-
 	</div>
 
 	
 
 
 </main>
+
+<style>
+    :border-box {
+        box-sizing: border-box;
+    }
+
+    .timeline-container {
+        position: relative;
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 20px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    
+    .timeline-line {
+        position: absolute;
+        left: 28px;
+        top: 10px;
+        bottom: 10px;
+        width: 2px;
+        background-color: #e2e8f0; /* Soft gray */
+    }
+
+    .timeline-item {
+        position: relative;
+        padding-left: 45px;
+        margin-bottom: 35px;
+    }
+
+    /* Avoid extra spacing on the last item */
+    .timeline-item:last-child {
+        margin-bottom: 0;
+    }
+
+    
+    .timeline-dot {
+        position: absolute;
+        left: 20px;
+        top: 6px;
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background-color: #ffffff;
+        border: 3px solid #3bbbf6; /* Vibrant blue */
+        z-index: 1;
+        transition: background-color 0.2s ease;
+    }
+
+    /* Highlight the dot when hovering over the item */
+    .timeline-item:hover .timeline-dot {
+        background-color: #3bbbf6;
+    }
+
+    .timeline-content {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .event-date {
+        font-size: 0.85rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #64748b; /* Muted slate */
+    }
+
+    .event-title {
+        margin: 0;
+        font-size: 1.2rem;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+
+    .event-title a {
+        color: #1e293b; /* Dark slate */
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        transition: color 0.2s ease;
+    }
+
+    .event-title a:hover {
+        color: #3b82f6; /* Blue on hover */
+    }
+
+    .link-arrow {
+        font-size: 1rem;
+        opacity: 0;
+        transform: translateX(-5px);
+        transition: all 0.2s ease;
+    }
+
+    .event-title a:hover .link-arrow {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    .event-description {
+        margin: 0;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        color: #475569; /* Soft text color */
+    }
+
+    /* Mobile optimization */
+    @media (max-width: 640px) {
+        .timeline-container {
+            padding: 0 10px;
+        }
+        .event-title {
+            font-size: 1.05rem;
+        }
+    }
+</style>
