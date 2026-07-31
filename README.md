@@ -11,6 +11,12 @@ Changes in U.S. trade policy affect local economies differently depending on the
 
 ---
 
+## Acknowledgments
+
+This project adapts the open-source methodology and web framework developed for mappingtariffs.org by the School of Cities. The adaptation extends the approach to analyze tariff exposure across Mexico. Please see mappingtariffs.org for the original project and methodology.
+
+---
+
 ## Key Features
 
 - **Interactive Map:** View municipality-level vulnerability scores using MapLibre GL.
