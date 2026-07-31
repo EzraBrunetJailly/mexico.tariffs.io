@@ -1,42 +1,39 @@
-# sv
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+# Mexico Tariff Exposure Map
 
-## Creating a project
+An interactive web map showing how U.S. tariffs impact different municipalities and economic sectors across Mexico. Built with Python, SvelteKit, and MapLibre GL, and hosted on GitHub Pages.
 
-If you're seeing this, you've probably already done this step. Congrats!
+---
 
-```sh
-# create a new project
-npx sv create my-app
-```
+## About the Project
 
-To recreate this project with the same configuration:
+Changes in U.S. trade policy affect local economies differently depending on their industries. This tool combines business data from DENUE with official map boundaries from INEGI to calculate a local tariff risk score for Mexican municipalities.
 
-```sh
-# recreate this project
-npx sv@0.15.1 create --template minimal --types jsdoc --add prettier eslint sveltekit-adapter="adapter:static" --install npm my-geospatial-site
-```
+---
 
-## Developing
+## Key Features
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+- **Interactive Map:** View municipality-level vulnerability scores using MapLibre GL.
+- **Industry Breakdown:** See which sectors (automotive, agriculture, manufacturing) are most exposed.
+- **Trade Timeline:** Follow key U.S.–Mexico trade events and policy shifts from 2025 to 2026.
+- **Search and Filter:** Find specific states or municipalities quickly.
+- **Static Hosting:** Runs entirely on GitHub Pages without needing a dedicated backend server.
 
-```sh
-npm run dev
+---
 
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
+## How It Works
 
-## Building
+1. **Data Processing (Python):** Clean DENUE business records, aggregate them by industry code, and join them with INEGI spatial boundaries.
+2. **Risk Calculation:** Weight each municipality's vulnerability based on local employment in export-heavy sectors.
+3. **Web Interface (SvelteKit):** Render vector tiles and interactive charts on the web.
 
-To create a production version of your app:
+---
 
-```sh
-npm run build
-```
+## Tech Stack
 
-You can preview the production build with `npm run preview`.
+- **Data Pipeline:** Python, Pandas, GeoPandas
+- **Frontend:** SvelteKit, MapLibre GL JS, Tailwind CSS
+- **Hosting:** GitHub Pages (`@sveltejs/adapter-static`)
+- **Template Base:** Adapted from open-source mapping code by the School of Cities
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+---
