@@ -1,7 +1,7 @@
 
 # Mexico Tariff Exposure Map
 
-An interactive web map showing how U.S. tariffs impact different municipalities and economic sectors across Mexico. Built with Python, SvelteKit, and MapLibre GL, and hosted on GitHub Pages.
+An interactive web map showing how U.S. tariffs impact different municipalities and economic sectors across Mexico. Built with Python, SvelteKit, and MapLibre, and hosted on GitHub Pages.
 
 ---
 
@@ -19,7 +19,7 @@ This project adapts the open-source methodology and web framework developed for 
 
 ## Key Features
 
-- **Interactive Map:** View municipality-level vulnerability scores using MapLibre GL.
+- **Interactive Map:** View municipality-level vulnerability scores using MapLibre.
 - **Industry Breakdown:** See which sectors (automotive, agriculture, manufacturing) are most exposed.
 - **Trade Timeline:** Follow key U.S.–Mexico trade events and policy shifts from 2025 to 2026.
 - **Search and Filter:** Find specific states or municipalities quickly.
@@ -38,7 +38,7 @@ This project adapts the open-source methodology and web framework developed for 
 ## Tech Stack
 
 - **Data Pipeline:** Python, Pandas, GeoPandas
-- **Frontend:** SvelteKit, MapLibre GL JS, Tailwind CSS
+- **Frontend:** SvelteKit, MapLibre, CSS
 - **Hosting:** GitHub Pages (`@sveltejs/adapter-static`)
 - **Template Base:** Adapted from open-source mapping code by the School of Cities
 
