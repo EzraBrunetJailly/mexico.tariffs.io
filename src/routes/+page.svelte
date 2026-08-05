@@ -78,7 +78,7 @@
         {
             date: "February 20, 2026",
             title: "Supreme Court Strikes Down Tariffs; Surcharge Replaces Them",
-            description: "The U.S. Supreme Court rules that the IEEPA-backed general tariffs are unconstitutional. The White House immediately pivots, substituting a 10% temporary import surcharge for 150 days under the Trade Act of 1974.",
+            description: "The U.S. Supreme Court rules that the IEEPA-backed general tariffs are unconstitutional. The White House immediately pivots, substituting a 10% temporary import surcharge for 150 days under the Section 122 of the Trade Act of 1974.",
             url: "https://www.whitehouse.gov/presidential-actions/2026/02/ending-certain-tariff-actions/"
         },
         {
@@ -92,6 +92,12 @@
             title: "EU and Mexico Finalize Free Trade Agreement",
             description: "Mexico and the European Union sign an expansive trade pact, eliminating tariffs on 99% of exchanged products.",
             url: "https://www.dw.com/es/ue-y-m%C3%A9xico-firman-pacto-comercial-que-deja-sin-arancel-a-99-de-productos-intercambiados/a-77258716"
+        },
+        {
+            date: "July 24, 2026",
+            title: "Temporary tariffs succeeded by Section 301 Tariffs",
+            description: "10% tariffs on Mexican non-CUSMA compliant goods are levied as Section 122 tariffs hit their 150 day limit.",
+            url: "https://www.grantthornton.com/insights/newsletters/tax/2026/hot-topics/jul-28/new-tariffs-imposed-on-countries-as-section-122-expires"
         }
     ];
 </script>
@@ -141,7 +147,7 @@
 	<div class="text">	
 
 		<p>
-			The US administration’s imposition of tariffs on Mexico has generated a wave of uncertainty, carrying the risk of economic losses across sectors, and reduced job growth. Volatile fluctuations paralyze decision making around investment, commercial expansion, and supply chains. While shifting trade regimes are negotiated at a national level, their consequences manifest locally in cities. Where might the localized impact of tariffs on businesses and jobs result in the greatest precarity?
+			The US administration’s imposition of tariffs on Mexico has generated a wave of uncertainty, carrying the risk of economic losses across sectors, and reduced job growth. Volatile fluctuations in tariff levels paralyze decision making around investment, commercial expansion, and supply chains. While shifting trade regimes are negotiated at a national level, their consequences manifest locally in cities. Where might the localized impact of tariffs on businesses and jobs result in the greatest precarity?
 		</p>
 
 		<p>
@@ -156,7 +162,7 @@
 		</ul>
 
 		<h2>
-			Background & Tariff Context (March 2025)
+			Background & Tariff Context
 		</h2>
 
 		<p>
@@ -214,7 +220,7 @@
 		</p>
 
 		<p>
-			This project was developed from the open methodology pioneered by the School of Cities. For a complete methodological review, please see <a href="https://github.com/schoolofcities/tariffs">their GitHub page</a>
+			This project was developed from the open methodology pioneered by the School of Cities. For a complete methodological review, please see <a href="https://github.com/schoolofcities/tariffs">their GitHub page</a>.
 		</p>
 
 		<p>

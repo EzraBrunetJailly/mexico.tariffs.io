@@ -1615,8 +1615,7 @@
 
 		<h2>Mapping potential direct exposure of U.S. tariffs in Mexico</h2>
 		<p style="font-size: 14px; margin-top: 25px; line-height: 20px;">
-			Prepared by <a href='https://www.linkedin.com/in/ezra-brunet-jailly/' target='_blank'>Ezra Brunet-Jailly</a> in completion of the UN Habitat Canada Data Collection & Analysis internship. Ezra would like to thank Dr. Luis Herrera-Favela, and Petr Kocourek for their encouragement and invaluable support. He gratefully acknowledges the work of the School of Cities <a href='https://mappingtariffs.org/' target='_blank'>Mapping Tariffs Project</a>, from which his work is derived.<br>
-			<i>Published April 2026.</i>
+			Prepared by <a href='https://www.linkedin.com/in/ezra-brunet-jailly/' target='_blank'>Ezra Brunet-Jailly</a>. Ezra would like to thank Dr. Luis Herrera-Favela, and Petr Kocourek for their encouragement and invaluable support. He gratefully acknowledges the work of the School of Cities <a href='https://mappingtariffs.org/' target='_blank'>Mapping Tariffs Project</a>, from which his work is derived.<br>
 		</p>
 
 		<div id = "select-wrapper">
